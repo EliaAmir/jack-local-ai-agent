@@ -1,0 +1,10 @@
+# Jack configuration template
+# Copy to config.yaml and fill in your Telegram bot token
+
+TELEGRAM_BOT_TOKEN: "your_token_here"
+MODEL: "gemma-4-e4b"
+FRAMEWORK: "openclaw"
+MAX_TOKENS: 4096
+TEMPERATURE: 0.7
+SYSTEM_ACCESS: true
+OS: "fedora"
